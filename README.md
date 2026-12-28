@@ -1,13 +1,13 @@
-简体中文 | [English](README.en.md)
+English | [简体中文](README.zh.md)
 
 # .github
 
-账号级默认社区健康文件与赞助配置仓库。
+Default community health files and funding configuration for repositories.
 
-## 文件说明
+## Files
 
-- `.github/FUNDING.yml`：配置仓库页面的 Sponsor 按钮链接。
+- `.github/FUNDING.yml`: Configures the Sponsor button links displayed on repository pages.
 
-## 生效方式
+## Behavior
 
-当本仓库为公开状态时，账号下未单独配置对应文件的仓库会自动继承这里的默认配置。单个仓库内放置同名文件可覆盖默认配置。
+When this repository is public, repositories under the account that do not define their own matching files automatically inherit these defaults. Adding a repository-specific file overrides the default.
